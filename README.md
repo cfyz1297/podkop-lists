@@ -23,6 +23,16 @@
 
 [Состав, источники и инструкция](claude/README.md).
 
+## GeoSite — восстановленные наборы
+
+Списки из кэша Podkop от 23.12.2026. Сохранены исходные `.srs` и читаемые `.json` с точными условиями совпадения доменов, суффиксов и регулярных выражений.
+
+- [Direct](direct/README.md) — 22 списка для прямых соединений.
+- [Proxy exceptions](proxy-exceptions/README.md) — Google, Telegram и Twitch.
+- [ADS Block](ads-block/README.md) — блокировка рекламы.
+
+В каждой категории приведены прямые ссылки для Podkop. Всего 26 наборов и 3 273 записи.
+
 ## Общее
 
 Workflow [`.github/workflows/update-lists.yml`](.github/workflows/update-lists.yml)
