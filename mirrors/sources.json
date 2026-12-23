@@ -1,0 +1,576 @@
+[
+  {
+    "path": "ads-block/SagerNet/sing-geosite/geosite-category-ads-all.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ads-all.srs",
+    "kind": "srs",
+    "tag": "rule4-geosite-category-ads-all-remote-domains-ruleset",
+    "initial_sha256": "2e4cb012fde154b548ec755396c8eb84f345664201ffb986f123216b3ac91969",
+    "initial_entries": 917,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "proxy-exceptions/SagerNet/sing-geosite/geosite-twitch.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-twitch.srs",
+    "kind": "srs",
+    "tag": "rule2-geosite-twitch-remote-domains-ruleset",
+    "initial_sha256": "33a8259749d304de2629b41c597ff8b196b6c14624235fb68f052885ab61f925",
+    "initial_entries": 35,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "proxy-exceptions/SagerNet/sing-geosite/geosite-google.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
+    "kind": "srs",
+    "tag": "rule2-geosite-google-remote-domains-ruleset",
+    "initial_sha256": "f768416f8b07568a0f92ed004732f3ebec335240b75833839758a770f070bc7e",
+    "initial_entries": 944,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "proxy-exceptions/SagerNet/sing-geosite/geosite-telegram.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs",
+    "kind": "srs",
+    "tag": "rule2-geosite-telegram-remote-domains-ruleset",
+    "initial_sha256": "df9790ad68a8e9f9f586ce3658e0b68c1f06486af110f777988ff438d72f8001",
+    "initial_entries": 21,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-category-ru.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ru.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-category-ru-remote-domains-ruleset",
+    "initial_sha256": "6e8e3c3407d5fce6582ba4b78a829e24fbe530bc94ce15e21e7f093b776a45b5",
+    "initial_entries": 1178,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-zoom.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-zoom.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-zoom-remote-domains-ruleset",
+    "initial_sha256": "7ee7661d573b84f27997fd3d4ae49cf8ada85329f0eeed19622683bc3cd6c96a",
+    "initial_entries": 3,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-reddit.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-reddit.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-reddit-remote-domains-ruleset",
+    "initial_sha256": "b80f4adbdb8f131c9ff94b107bfbef2ca9fe3c9b5256b597973a4bde0624a72c",
+    "initial_entries": 12,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-tumblr.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tumblr.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-tumblr-remote-domains-ruleset",
+    "initial_sha256": "4bcc788f8cea66aed08720aa7f223c8ca4f043827132b8b27f67c767c45ba200",
+    "initial_entries": 1,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-pinterest.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-pinterest.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-pinterest-remote-domains-ruleset",
+    "initial_sha256": "6cea5bfc12e2d3ef2ba727b06d861945774d18e7a4db1622511abe4ed0c6a9aa",
+    "initial_entries": 52,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-duckduckgo.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-duckduckgo.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-duckduckgo-remote-domains-ruleset",
+    "initial_sha256": "5a1d08b47f400cac9794f5bd8103b294a9b20980d4b93ade3ce4b86529bf2154",
+    "initial_entries": 44,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-yahoo.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-yahoo.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-yahoo-remote-domains-ruleset",
+    "initial_sha256": "04a5582640cffdf81baede9ca4430b5fe93c6ee951fc685e7578d0e571f744b0",
+    "initial_entries": 178,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-oracle.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-oracle.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-oracle-remote-domains-ruleset",
+    "initial_sha256": "f8623aad0994a4c6d6a1c72b4564dd5bd62007fa96d4ff6f145ca33efe4a5054",
+    "initial_entries": 19,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-blender.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-blender.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-blender-remote-domains-ruleset",
+    "initial_sha256": "9376147d083866cde20112e6a7ee2501100b7c9b4e13f6fc136b0c341879035b",
+    "initial_entries": 3,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-debian.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-debian.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-debian-remote-domains-ruleset",
+    "initial_sha256": "e2d630b14dcc3b38df47971624e21502a087ac087f0cb9dc98cdc2fdce1cc1f2",
+    "initial_entries": 3,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-canonical.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-canonical.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-canonical-remote-domains-ruleset",
+    "initial_sha256": "89ee89e6f7614c6ce78d7d745febefead4fae606f74cfb9c90f633701b0fb27b",
+    "initial_entries": 12,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-python.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-python.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-python-remote-domains-ruleset",
+    "initial_sha256": "231fa01e8f5b4fc4afd448265d3eeb825a7f9551cbc219b8f1b595303f34dbb1",
+    "initial_entries": 6,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-doi.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-doi.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-doi-remote-domains-ruleset",
+    "initial_sha256": "a4bb699f7a642daeb868207f026f9dec6fdd44be42bb3b0290f3c620ed9999c3",
+    "initial_entries": 2,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-springer.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-springer.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-springer-remote-domains-ruleset",
+    "initial_sha256": "38bd22e3eaf590988e46cd2ce034f7b5a07c451b23fdb882fc4faa583bc8394e",
+    "initial_entries": 5,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-elsevier.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-elsevier.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-elsevier-remote-domains-ruleset",
+    "initial_sha256": "705dc80e8504da5c38943611f6d2b17cdf387255d34b3eb5c4b0ce18d58bde41",
+    "initial_entries": 14,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-sciencedirect.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-sciencedirect.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-sciencedirect-remote-domains-ruleset",
+    "initial_sha256": "fc755df24df98ae38a83db7bddd58568958f0c884bcc68bd95ba476b637cb1a7",
+    "initial_entries": 2,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-sci-hub.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-sci-hub.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-sci-hub-remote-domains-ruleset",
+    "initial_sha256": "4e08d4b601378246a3f6e26c5c187719cbdc8c53fc227e2253b9081ef88dbc34",
+    "initial_entries": 6,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/SagerNet/sing-geosite/geosite-duolingo.srs",
+    "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-duolingo.srs",
+    "kind": "srs",
+    "tag": "rule1-geosite-duolingo-remote-domains-ruleset",
+    "initial_sha256": "e8bf03c3835c1ae553774fcb2e54cfdb9a67b63014182e2bc891adcb41721aec",
+    "initial_entries": 5,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/Dushnilin/tachyon-lists/ru_domains.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/ru_domains.srs",
+    "kind": "srs",
+    "tag": "rule1-ru_domains-remote-domains-ruleset",
+    "initial_sha256": "e4b7b2d8042ab816646e71aac768e027582854628c2d857eaa6bae1b3c6aae55",
+    "initial_entries": 872,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/Dushnilin/tachyon-lists/ru_whitelist.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/ru_whitelist.srs",
+    "kind": "srs",
+    "tag": "rule1-ru_whitelist-remote-domains-ruleset",
+    "initial_sha256": "3bb169384ab6e206d5542dcbf5a48662831ef2e3379cc63271edcdbc668134c5",
+    "initial_entries": 423,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/Dushnilin/tachyon-lists/steam_cdn.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/steam_cdn.srs",
+    "kind": "srs",
+    "tag": "rule1-steam_cdn-remote-domains-ruleset",
+    "initial_sha256": "31939b2faed4c3d40fd2c12fe7c86a1d5efb2a79569f4ac1e17ddda09c433386",
+    "initial_entries": 99,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/Dushnilin/tachyon-lists/consoles_cdn.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/consoles_cdn.srs",
+    "kind": "srs",
+    "tag": "rule1-consoles_cdn-remote-domains-ruleset",
+    "initial_sha256": "04f896839933543b5dcb28470d4203377f790a2961cf765e1e6b6c195edb9daf",
+    "initial_entries": 16,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/kyoresuas/ru-direct/ru-standard.domains.txt",
+    "url": "https://raw.githubusercontent.com/kyoresuas/ru-direct/release/ru-standard.domains.txt",
+    "kind": "domain",
+    "tag": "rule1-ru-standard-text-domains-ruleset",
+    "initial_sha256": "cb53b1b99bb63bb8fc9e13b260f3b818756102d8daadba6dacdc8f527bc7a3c6",
+    "initial_entries": 2622,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/kyoresuas/ru-direct/ru-standard.ipv4.txt",
+    "url": "https://raw.githubusercontent.com/kyoresuas/ru-direct/release/ru-standard.ipv4.txt",
+    "kind": "ip",
+    "tag": "rule1-ru-standard-text-subnets-ruleset",
+    "initial_sha256": "7198bb787f1942e1ca6cdcb1cc4e5ee6881c9375d130ccce5bbd960791ee6d26",
+    "initial_entries": 839,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "direct/kyoresuas/ru-direct/ru-standard.ipv6.txt",
+    "url": "https://raw.githubusercontent.com/kyoresuas/ru-direct/release/ru-standard.ipv6.txt",
+    "kind": "ip",
+    "tag": "rule1-ru-standard-2-text-subnets-ruleset",
+    "initial_sha256": "890fc687f62ff95bb828b1ee8e7989aa26acd8d9a8596ea3d60164e14fda126f",
+    "initial_entries": 78,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/discord.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/discord.srs",
+    "kind": "srs",
+    "tag": "main-discord-community-ruleset",
+    "initial_sha256": "516b6812514646a8e740ed37c474407583a95d469881ec600a4f421a58d01a06",
+    "initial_entries": 31,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/telegram.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/telegram.srs",
+    "kind": "srs",
+    "tag": "main-telegram-community-ruleset",
+    "initial_sha256": "87f6bf28fd5586329abfeb4a856a7515df6ab852e2b39a2c26266881e2f38ba6",
+    "initial_entries": 30,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/cloudflare.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/cloudflare.srs",
+    "kind": "srs",
+    "tag": "main-cloudflare-community-ruleset",
+    "initial_sha256": "fbf51d38de31d609385363434d2018351911a59ba87b23ecba772105479cb28a",
+    "initial_entries": 19,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/google_play.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/google_play.srs",
+    "kind": "srs",
+    "tag": "main-google_play-community-ruleset",
+    "initial_sha256": "e823a3ea075cc8adff83f60bfef37f0ad935067d59b5fd26971be5e07ad71a6c",
+    "initial_entries": 12,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/hetzner.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/hetzner.srs",
+    "kind": "srs",
+    "tag": "main-hetzner-community-ruleset",
+    "initial_sha256": "9342578c2a3917a152ef27942aa5761857451832bf6204260e9fd385b3c48539",
+    "initial_entries": 85,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/ovh.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/ovh.srs",
+    "kind": "srs",
+    "tag": "main-ovh-community-ruleset",
+    "initial_sha256": "33a54aa9205caa038dd97d70fd337814064a12a715dbb015b6f9e77a372339d7",
+    "initial_entries": 667,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/digitalocean.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/digitalocean.srs",
+    "kind": "srs",
+    "tag": "main-digitalocean-community-ruleset",
+    "initial_sha256": "0fae51e30a3bb09c09ec18b0851a8a38ae7c1eaf9efee2fadc948cb261bceac6",
+    "initial_entries": 178,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/cloudfront.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/cloudfront.srs",
+    "kind": "srs",
+    "tag": "main-cloudfront-community-ruleset",
+    "initial_sha256": "a3394cd5515da540af8f0ef0c7fc8a1a68e9bc0b77121c809dc33a3ae64a973f",
+    "initial_entries": 185,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/russia_inside.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/russia_inside.srs",
+    "kind": "srs",
+    "tag": "main-russia_inside-community-ruleset",
+    "initial_sha256": "b14105d17273ed6084334bf6fa1a781a5e95d66c2fff1f345c4cd8fe1836dc7b",
+    "initial_entries": 1183,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/meta.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/meta.srs",
+    "kind": "srs",
+    "tag": "main-meta-community-ruleset",
+    "initial_sha256": "760b1757bee1be1d90052229d493ab8ff37d1cc712cb6ce378a00be06f92d7e8",
+    "initial_entries": 99,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/itdoginfo/allow-domains/twitter.srs",
+    "url": "https://github.com/itdoginfo/allow-domains/releases/latest/download/twitter.srs",
+    "kind": "srs",
+    "tag": "main-twitter-community-ruleset",
+    "initial_sha256": "f31736c1c591fd5d4dc80a0cd97a7f4285da863a0125216b48552244bbf4adf8",
+    "initial_entries": 33,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/cfyz1297/podkop-lists/opencode-zen-go-extended-domains.txt",
+    "url": "https://raw.githubusercontent.com/cfyz1297/podkop-lists/main/opencode/opencode-zen-go-extended-domains.txt",
+    "kind": "domain",
+    "tag": "main-opencode-zen-go-extended-domains-text-domains-ruleset",
+    "initial_sha256": "7b84c8d0f2f3b1fd63b7ddbd03b5d20913529363dd3118f72295f3cc6c41dba4",
+    "initial_entries": 9,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/shvchk/unblock-net/ru-blocked.list",
+    "url": "https://raw.githubusercontent.com/shvchk/unblock-net/main/lists/ru-blocked.list",
+    "kind": "domain",
+    "tag": "main-ru-blocked-text-domains-ruleset",
+    "initial_sha256": "405d0a5341694473baf589411f9a692817609135bd28718908cef90323645b92",
+    "initial_entries": 622,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/discord.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/discord.srs",
+    "kind": "srs",
+    "tag": "main-discord-remote-domains-ruleset",
+    "initial_sha256": "289c98b6887f4de780670618deed0613c2cd489818b2c8abd1ee9d12bb972734",
+    "initial_entries": 28,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/whatsapp.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/whatsapp.srs",
+    "kind": "srs",
+    "tag": "main-whatsapp-remote-domains-ruleset",
+    "initial_sha256": "69c3a413c97070f9db7ea836c48998217e2fbfb2535b887e312424da843554a3",
+    "initial_entries": 11,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/openai.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/openai.srs",
+    "kind": "srs",
+    "tag": "main-openai-remote-domains-ruleset",
+    "initial_sha256": "d1011e139c24a928648d8137d5977563efdf3b8f018096d16f08d7d4ccfd1714",
+    "initial_entries": 30,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/apple.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple.srs",
+    "kind": "srs",
+    "tag": "main-apple-remote-domains-ruleset",
+    "initial_sha256": "6711178e60a2fe3616b60ec281db3cb04b218bf56c0ad6dab49d64fef51a09a6",
+    "initial_entries": 1672,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/anthropic.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/anthropic.srs",
+    "kind": "srs",
+    "tag": "main-anthropic-remote-domains-ruleset",
+    "initial_sha256": "75692a78a8ce5a1b0c0058b70e7c115b2a8539a4b145a964db692f2197c86881",
+    "initial_entries": 21,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/google.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google.srs",
+    "kind": "srs",
+    "tag": "main-google-remote-domains-ruleset",
+    "initial_sha256": "46e37cd1af7cbf0fc288330dc5520347e8dd9e26d9f299a65d7378e5ecc86c18",
+    "initial_entries": 1064,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/twitter.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/twitter.srs",
+    "kind": "srs",
+    "tag": "main-twitter-remote-domains-ruleset",
+    "initial_sha256": "a2da69babdc2441e8ac487ddf91a5259e4628de74f44bb9bcd6a2113841bac0f",
+    "initial_entries": 24,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/facebook.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/facebook.srs",
+    "kind": "srs",
+    "tag": "main-facebook-remote-domains-ruleset",
+    "initial_sha256": "c5b91d4ed45e7b7d06de351a2f29e1907782fad8e937d5ed0461121e4c0a977b",
+    "initial_entries": 397,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/instagram.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/instagram.srs",
+    "kind": "srs",
+    "tag": "main-instagram-remote-domains-ruleset",
+    "initial_sha256": "3170880684d30b3a2b4bc79279d9eb0aa35aeef171c4a6dd910f74a645911b48",
+    "initial_entries": 74,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/Dushnilin/tachyon-lists/messengers.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/messengers.srs",
+    "kind": "srs",
+    "tag": "main-messengers-remote-domains-ruleset",
+    "initial_sha256": "0c20b6378d6e3bd182d8a2ca42a48733cb0d5750f99b0f3b91fe8115b8d4ecdd",
+    "initial_entries": 30,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/Dushnilin/tachyon-lists/youtube.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/youtube.srs",
+    "kind": "srs",
+    "tag": "main-youtube-remote-domains-ruleset",
+    "initial_sha256": "41e3fcb3ea512e2c38527cdfeb3b43dd9bc8c326bfa987e2096db8fe87449d60",
+    "initial_entries": 183,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/Dushnilin/tachyon-lists/xai.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/xai.srs",
+    "kind": "srs",
+    "tag": "main-xai-remote-domains-ruleset",
+    "initial_sha256": "8e6badb6ffdad4be23d09fb3b13049ff3e70ebf62d4f653250e1fc9f73900f72",
+    "initial_entries": 6,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/Dushnilin/tachyon-lists/twitch.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/twitch.srs",
+    "kind": "srs",
+    "tag": "main-twitch-remote-domains-ruleset",
+    "initial_sha256": "28d67b87af369bc857287ff39938d8c2f6eccfd3c2aa30aa59afa26e7b130de8",
+    "initial_entries": 43,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/Dushnilin/tachyon-lists/google_ai.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/google_ai.srs",
+    "kind": "srs",
+    "tag": "main-google_ai-remote-domains-ruleset",
+    "initial_sha256": "62d9b468551af153a3fdd4b2fd7b9d26cfe7e2ef441dfee81dba44bae33098ba",
+    "initial_entries": 65,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/Dushnilin/tachyon-lists/russia_inside.srs",
+    "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/russia_inside.srs",
+    "kind": "srs",
+    "tag": "main-russia_inside-remote-domains-ruleset",
+    "initial_sha256": "98405206295b4b1d4a28baf1e92fc8e4e9d8602d1911b383b8b9bfeea55a36c2",
+    "initial_entries": 73454,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/123jjck/cdn-ip-ranges/telegram_plain_ipv4.txt",
+    "url": "https://raw.githubusercontent.com/123jjck/cdn-ip-ranges/refs/heads/main/telegram/telegram_plain_ipv4.txt",
+    "kind": "ip",
+    "tag": "main-telegram_plain_ipv4-text-subnets-ruleset",
+    "initial_sha256": "54416505063cf7289b6a139e9e741b49f3e40869a4274ae6be0afb3ccaadfb05",
+    "initial_entries": 10,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/123jjck/cdn-ip-ranges/discord-voice_plain_ipv4.txt",
+    "url": "https://raw.githubusercontent.com/123jjck/cdn-ip-ranges/refs/heads/main/discord-voice/discord-voice_plain_ipv4.txt",
+    "kind": "ip",
+    "tag": "main-discord-voice_plain_ipv4-text-subnets-ruleset",
+    "initial_sha256": "35c26376f0bc8571fe480920958e5d097aa167a46e43453fe00426923a111d15",
+    "initial_entries": 584,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/cfyz1297/podkop-lists/opencode-ipv4-snapshot-2026-10-19.txt",
+    "url": "https://raw.githubusercontent.com/cfyz1297/podkop-lists/main/opencode/opencode-ipv4-snapshot-2026-10-19.txt",
+    "kind": "ip",
+    "tag": "main-opencode-ipv4-snapshot-2026-10-19-text-subnets-ruleset",
+    "initial_sha256": "85065275a61380dda03341b15ac48d4f78a6b8a3886ba28a44d8eaab6b0cb67e",
+    "initial_entries": 11,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/123jjck/cdn-ip-ranges/cdn-only_singbox_ipv4.srs",
+    "url": "https://raw.githubusercontent.com/123jjck/cdn-ip-ranges/refs/heads/main/cdn-only/cdn-only_singbox_ipv4.srs",
+    "kind": "srs",
+    "tag": "main-cdn-only_singbox_ipv4-remote-subnets-ruleset",
+    "initial_sha256": "f55102df403c0e5c5b1caccf14fdbae9b9e7858c6f2500fe19775467e497ea91",
+    "initial_entries": 11339,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "main/MetaCubeX/meta-rules-dat/AS399358.srs",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS399358.srs",
+    "kind": "srs",
+    "tag": "main-AS399358-remote-subnets-ruleset",
+    "initial_sha256": "f1041274a81d961f3195ff319cb40dcc648ac4707fa09604ae9b0d33537e0afc",
+    "initial_entries": 3,
+    "initial_origin": "router cache 2026-12-23"
+  },
+  {
+    "path": "sni/Runnin4ik/dpi-detector/whitelist_sni.txt",
+    "url": "https://raw.githubusercontent.com/Runnin4ik/dpi-detector/main/whitelist_sni.txt",
+    "kind": "domain",
+    "initial_sha256": "0f85b93e7a15c8d5f53aa1abb02f81eade6d5645217f6cf155dbecbea73ffa41",
+    "initial_entries": 188,
+    "initial_origin": "upstream download"
+  },
+  {
+    "path": "sni/cheburcheck/domains.csv",
+    "url": "https://cheburcheck.ru/whitelist/domains.csv",
+    "kind": "csv",
+    "initial_sha256": "9d091af939966fb995a9bcca5765251ab995fa5f4b542f4b5e39725aae2b7e3e",
+    "initial_entries": 2138,
+    "initial_origin": "upstream download"
+  }
+]

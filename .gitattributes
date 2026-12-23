@@ -1,0 +1,5 @@
+# Preserve exact upstream bytes, including text line endings.
+mirrors/accepted/** -text
+mirrors/pending/** -text
+mirrors/manual/** -text
+mirrors/pending/README.md text eol=lf

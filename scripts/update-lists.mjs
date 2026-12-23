@@ -80,7 +80,7 @@ function listFiles(dir) {
     .readdirSync(dir, { withFileTypes: true })
     .flatMap((entry) => {
       const full = path.join(dir, entry.name);
-      if (entry.isDirectory()) return entry.name === ".git" || entry.name === "scripts" ? [] : listFiles(full);
+      if (entry.isDirectory()) return [".git", "scripts", "mirrors"].includes(entry.name) ? [] : listFiles(full);
       return entry.name.endsWith(".txt") ? [full] : [];
     });
 }

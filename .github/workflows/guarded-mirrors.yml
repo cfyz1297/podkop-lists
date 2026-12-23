@@ -1,0 +1,51 @@
+name: Guarded list mirrors
+
+on:
+  schedule:
+    - cron: "43 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Serialize with the existing Anthropic refresh to avoid competing pushes.
+concurrency:
+  group: update-lists
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned sing-box
+        run: |
+          curl --fail --location --retry 3 --max-time 180 \
+            https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box-1.14.8-linux-amd64.tar.gz \
+            --output "$RUNNER_TEMP/sing-box.tar.gz"
+          echo "6e8f1df4be5a483351e55a2e6ab24e21b7a2c804d2d787a7899c7a969ee9f9b7  $RUNNER_TEMP/sing-box.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/sing-box.tar.gz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/sing-box-1.14.8-linux-amd64" >> "$GITHUB_PATH"
+      - name: Test mirror guard
+        run: python3 -m unittest scripts.test_mirror_lists
+      - name: Compare original sources
+        id: compare
+        continue-on-error: true
+        run: python3 scripts/mirror_lists.py
+      - name: Publish report and validated candidates
+        if: steps.compare.outcome == 'success' || steps.compare.outcome == 'failure'
+        run: |
+          git add -- mirrors
+          if git diff --cached --quiet; then
+            echo "No mirror changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(mirrors): refresh guarded copies and review candidates"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Report source failures
+        if: steps.compare.outcome == 'failure'
+        run: exit 1
